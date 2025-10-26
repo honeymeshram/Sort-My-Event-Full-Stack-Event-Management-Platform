@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/sortmyevent_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+    username: root
+    password: Tushar@7489
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # Automatically create/update tables
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  application:
+    name: sortmyevent-backend
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: QmJjQ0VwY2hxZk5uQ1F2Y3Rkd25Ha3N0d3JwZlJaeFl4d0RjU0RMY1k4bVNqcXBYZ0JpZ3dYdUxhQ0lTd1lDRHhjZk9FbkhweFhDZQ==
+    expiration: 86400000 # 1 day in milliseconds
+
+
